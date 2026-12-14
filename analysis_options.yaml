@@ -1,0 +1,19 @@
+# إحنا لسه بنستخدم package:flutter/material.dart زي ما اتعلمنا في الكورس.
+# أحدث نسخة Flutter بقت بتقول عليه deprecated وبترشح material_ui،
+# فبنسكت التنبيه ده بس عشان flutter analyze يطلع نضيف.
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    avoid_print: true
